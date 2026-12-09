@@ -218,3 +218,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+강화학습 프로젝트/Cliff-Walking-Report.docx
+*.pdf
